@@ -1,37 +1,42 @@
-# MCU–VCU Communication and Automotive IPC
+# Automotive Instrument Panel Cluster (IPC) on Embedded Linux
 
-**Technologies:** STM32, Embedded C/C++, UART, Embedded Linux, Yocto, Qt/QML
+**Technologies:** C++, Qt/QML, Embedded Linux, Yocto, Raspberry Pi 3
 
 ## Overview
 
-This project develops an embedded automotive system that integrates an STM32-based MCU with a Vehicle Control Unit (VCU) and an Instrument Panel Cluster (IPC).
-
-The MCU acquires and processes sensor data, then transmits vehicle information to the VCU via UART. The VCU receives and parses the data before updating the IPC interface, developed with Qt/QML and deployed on a Raspberry Pi 3 running Embedded Linux.
+Developing an automotive Instrument Panel Cluster (IPC) HMI application using Qt/QML and C++ on an Embedded Linux platform. The application displays vehicle information through interactive UI components, with C++ backend integration and dynamic data management.
 
 ## Key Features
 
-- Develop STM32 firmware for sensor acquisition and data processing.
-- Implement UART communication and data frame packaging/parsing between MCU and VCU.
-- Process received vehicle data and integrate it with the IPC application.
-- Develop a Qt/QML interface with a C++ backend.
-- Build and deploy Embedded Linux using Yocto Project.
+- Develop automotive HMI interfaces using Qt/QML.
+- Implement C++ backend components and integrate with QML using Qt Signal-Slot.
+- Manage dynamic vehicle information using `QAbstractListModel`.
+- Build and customize Embedded Linux images using Yocto Project.
+- Cross-compile, deploy, and debug applications on Raspberry Pi 3.
 
 ## System Architecture
 
 ```text
-Sensors → STM32 MCU → UART → VCU → Qt/QML IPC
-                                  |
-                           Raspberry Pi 3
-                           Embedded Linux
+Vehicle Information
+        |
+   C++ Backend
+        |
+  Qt Signal-Slot
+        |
+   QML Interface
+        |
+    IPC HMI
+        |
+  Raspberry Pi 3
+  Embedded Linux
+      (Yocto)
 ```
 
 ## Technologies
 
-- **Firmware:** Embedded C, STM32
-- **Communication:** UART
-- **Application:** C++, Qt/QML
-- **Platform:** Raspberry Pi 3, Embedded Linux, Yocto Project
-
-## Repository
-
-[GitHub – IPC_Automotive](https://github.com/KienNT0501/IPC_Automotive)
+- **Programming:** C/C++
+- **Framework:** Qt/QML
+- **Architecture:** Model-View, QAbstractListModel
+- **Platform:** Raspberry Pi 3, Embedded Linux
+- **Build System:** Yocto Project, BitBake
+- **Tools:** Git, Linux
