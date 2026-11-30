@@ -40,3 +40,7 @@ Vehicle Information
 - **Platform:** Raspberry Pi 3, Embedded Linux
 - **Build System:** Yocto Project, BitBake
 - **Tools:** Git, Linux
+
+  
+  <img width="1920" height="1160" alt="Screenshot from 2026-11-30 09-19-14" src="https://github.com/user-attachments/assets/f35be8f0-706e-4643-9ae4-1d95bdab9850" />
+
